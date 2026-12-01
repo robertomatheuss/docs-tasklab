@@ -1,0 +1,3 @@
+# Reflexão sobre Docs as Code
+
+Tratar documentação como código permite manter texto e configurações versionados, revisar alterações e acompanhar o histórico. O Git facilita a colaboração e a recuperação de versões, enquanto o build verifica links e a publicação automática reduz tarefas repetitivas. Markdown mantém o conteúdo em arquivos simples e portáveis. Por outro lado, configurar ferramentas e resolver conflitos exige conhecimentos técnicos que um editor visual pode dispensar. A revisão de imagens e a aprendizagem de Markdown também podem demandar tempo. Uma wiki pode ser mais acessível para edições rápidas por pessoas sem familiaridade com Git; a escolha depende da equipe e do processo de revisão.

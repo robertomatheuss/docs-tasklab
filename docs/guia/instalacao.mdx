@@ -1,0 +1,39 @@
+---
+sidebar_position: 1
+title: Instalação e execução
+---
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação e execução
+
+É necessário ter **Node.js 22**, npm e Git. A instalação das dependências e do Chromium para os testes exige internet.
+
+<Tabs groupId="sistema-operacional">
+<TabItem value="windows" label="Windows (PowerShell)" default>
+
+```powershell title="PowerShell" {1}
+git clone https://github.com/ZeNeto1/cucumber-e2e-ifal.git
+cd cucumber-e2e-ifal
+npm install
+npm start
+```
+
+</TabItem>
+<TabItem value="linux" label="Linux (Bash)">
+
+```bash title="Terminal Linux"
+git clone https://github.com/ZeNeto1/cucumber-e2e-ifal.git
+cd cucumber-e2e-ifal
+npm install
+npm start
+```
+
+</TabItem>
+</Tabs>
+
+Abra [http://127.0.0.1:3000](http://127.0.0.1:3000) no navegador. Para encerrar o servidor, pressione Ctrl+C no terminal.
+
+:::tip[Próximo passo]
+Experimente [cadastrar uma tarefa](./primeiros-passos.md). Para os testes automatizados, consulte [testes E2E](../arquitetura/testes.md).
+:::

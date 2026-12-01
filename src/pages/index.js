@@ -1,0 +1,4 @@
+import Link from '@docusaurus/Link';
+import Layout from '@theme/Layout';
+import styles from './index.module.css';
+export default function Home() { return <Layout title="Início" description="Documentação do TaskLab"><header className={'hero hero--primary ' + styles.heroBanner}><div className="container"><h1 className="hero__title">TaskLab</h1><p className="hero__subtitle">Um pequeno laboratório para criar e consultar tarefas</p><Link className="button button--secondary button--lg" to="/docs/intro">Ler a documentação</Link></div></header><main className="container margin-vert--xl"><div className="row">{[['Cadastro simples','Registre tarefas com um título.'],['Consulta imediata','Confira a lista e a quantidade de itens.'],['Aprendizado prático','Conheça o fluxo e os testes E2E do projeto.']].map(([title, text]) => <section className="col col--4" key={title}><h2>{title}</h2><p>{text}</p></section>)}</div></main></Layout>; }
